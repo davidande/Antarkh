@@ -1,6 +1,6 @@
 # Antarkh
 
-> Autarkh voulait une seule voix. Antarkh en rallume des milliers.
+> Autarkh voulait une seule voix. Antarkh en rallume des milliers par un simple renversement de lettre.
 
 **Antarkh** le contre-chant d'*Autarkh*.
 
